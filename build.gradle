@@ -10,6 +10,7 @@ repositories {
 }
 
 dependencies {
+<<<<<<< HEAD
 
     // https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java
     testImplementation 'org.seleniumhq.selenium:selenium-java:4.32.0'
@@ -29,4 +30,12 @@ dependencies {
 
 test {
     useTestNG()
+//=======
+//    testImplementation platform('org.junit:junit-bom:5.10.0')
+//    testImplementation 'org.junit.jupiter:junit-jupiter'
 }
+
+//test {
+////    useJUnitPlatform()
+////>>>>>>> 27545448a1ddc1b776c821debdd47f379ec98b8e
+//}
